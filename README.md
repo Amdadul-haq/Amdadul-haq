@@ -56,8 +56,12 @@ A mobile application designed to streamline mosque operations, including donatio
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=default&hide_border=true" alt="Your GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=default&hide_border=true" alt="Your Streak Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Amdadul-haq&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amdadul-haq&theme=default&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amdadul-haq&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top Languages" />
 </p>
 
 ---
