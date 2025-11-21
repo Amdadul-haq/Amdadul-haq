@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Md. Amdadul Haque Milon 👋</h1>
+<h1 align="center">Hi there, I'm Md. Amdadul Haque👋</h1>
 <h3 align="center">A Passionate Full-Stack Developer from Dhaka, Bangladesh</h3>
 
 <p align="center">
