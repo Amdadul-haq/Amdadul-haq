@@ -28,7 +28,7 @@ I'm a final-year Computer Science and Engineering student at **Jagannath Univers
 | **Frontend & Full-Stack** | `HTML5`, `CSS3`, `Tailwind CSS`,`React.js`, `Next.js`, `React Native (Expo)` |
 | **Backend & Databases** | `Node.js`, `Next.js API Routes`, `PostgreSQL`, `MongoDB`, `MySQL`, `Supabase` |
 | **Programming Languages** | `C`, `C++`, `Java`, `Python`, `C#`, `JavaScript (ES6+)` |
-| **Tools & Platforms** | `Git & GitHub`, `VS Code`, `Netlify`, `Vercel`, `Render`, `Railway` |
+| **Tools & Platforms** | `Git & GitHub`, `VS Code`, `Netlify`, `Vercel`, `Render`, `Railway`,`Docker and Dockerhub` |
 
 ---
 
